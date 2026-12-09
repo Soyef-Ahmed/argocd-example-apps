@@ -1,7 +1,7 @@
 {
   "repoURL": "https://github.com/Soyef-Ahmed/argocd-example-apps",
-  "drySha": "123522f688a05e71b1f1a0e507a8b3f29317c0df",
+  "drySha": "a7f1a8da874105fedd3881156f08f53f8515f1cc",
   "commands": [
-    "helm template . --name-template development-helm-guestbook --namespace development --include-crds"
+    "helm template prod-helm-guestbook . --namespace prod --include-crds"
   ]
 }
