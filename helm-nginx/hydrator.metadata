@@ -1,7 +1,7 @@
 {
   "repoURL": "https://github.com/Soyef-Ahmed/argocd-example-apps",
-  "drySha": "b13dbbe95c48e2bc605e451321645c99cf067867",
+  "drySha": "a7f1a8da874105fedd3881156f08f53f8515f1cc",
   "commands": [
-    "helm template . --name-template staging-helm-nginx --namespace staging --include-crds"
+    "helm template staging-helm-nginx . --namespace staging --include-crds"
   ]
 }
