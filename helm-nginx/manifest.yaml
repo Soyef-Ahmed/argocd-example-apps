@@ -1,27 +1,27 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: development-helm-nginx
+  name: prod-helm-nginx
 spec:
   ports:
     - port: 80
       targetPort: 80
   selector:
-    app: development-helm-nginx
+    app: prod-helm-nginx
 ---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: development-helm-nginx
+  name: prod-helm-nginx
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
-      app: development-helm-nginx
+      app: prod-helm-nginx
   template:
     metadata:
       labels:
-        app: development-helm-nginx
+        app: prod-helm-nginx
     spec:
       containers:
         - image: nginx:1.27
