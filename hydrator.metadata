@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/Soyef-Ahmed/argocd-example-apps",
-  "drySha": "5161939674c3808434942ff58a931b5a7100f7d0",
+  "drySha": "12dff0bc6f4e642cd56af25c5f66b144c12835ca",
   "author": "Soyef Ahmed <soyef@hotmail.co.uk>",
-  "date": "2026-12-18T11:12:08Z",
-  "subject": "Point helm-nginx at a non-existent image tag.",
-  "body": "Deliberately broken commit for the release-train end-to-end test: dev\nshould fail dev-verified within 10 minutes and the release branch must not\nmove to this commit. Revert after the test.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+  "date": "2026-12-18T14:21:30Z",
+  "subject": "Scale helm-redis to three replicas.",
+  "body": "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
 }
