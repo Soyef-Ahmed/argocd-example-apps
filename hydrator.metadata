@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/Soyef-Ahmed/argocd-example-apps",
-  "drySha": "12dff0bc6f4e642cd56af25c5f66b144c12835ca",
+  "drySha": "98331a1f172cc87f09abf2a9fdbf88e2c7dfcc21",
   "author": "Soyef Ahmed <soyef@hotmail.co.uk>",
-  "date": "2026-12-18T14:21:30Z",
-  "subject": "Scale helm-redis to three replicas.",
-  "body": "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+  "date": "2026-12-18T15:05:16Z",
+  "subject": "Revert \"Point helm-nginx at a non-existent image tag.\"",
+  "body": "This reverts commit 5161939, which left development-helm-nginx Degraded and blocked the release train.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
 }
