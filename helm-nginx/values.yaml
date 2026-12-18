@@ -1,4 +1,4 @@
 replicaCount: 3
 image:
   repository: nginx
-  tag: "0.0.0-does-not-exist"
+  tag: "1.27"
