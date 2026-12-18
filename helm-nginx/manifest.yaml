@@ -24,7 +24,7 @@ spec:
         app: development-helm-nginx
     spec:
       containers:
-        - image: nginx:1.27
+        - image: nginx:0.0.0-does-not-exist
           name: nginx
           ports:
             - containerPort: 80
