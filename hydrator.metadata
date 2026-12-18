@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/Soyef-Ahmed/argocd-example-apps",
-  "drySha": "7e136f77e50cbb130040f20b42dd1d5ac7540b5b",
+  "drySha": "98331a1f172cc87f09abf2a9fdbf88e2c7dfcc21",
   "author": "Soyef Ahmed <soyef@hotmail.co.uk>",
-  "date": "2026-12-18T11:05:02Z",
-  "subject": "Scale helm-guestbook to three replicas.",
-  "body": "End-to-end test of the dev -> release -> prod release train: this commit\nshould soak in dev for 30 minutes, be fast-forwarded onto release by the\nrelease-train bot, and then appear in a prod promotion PR.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+  "date": "2026-12-18T15:05:16Z",
+  "subject": "Revert \"Point helm-nginx at a non-existent image tag.\"",
+  "body": "This reverts commit 5161939, which left development-helm-nginx Degraded and blocked the release train.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
 }
