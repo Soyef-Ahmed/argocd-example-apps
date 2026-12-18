@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/Soyef-Ahmed/argocd-example-apps",
-  "drySha": "a7f1a8da874105fedd3881156f08f53f8515f1cc",
+  "drySha": "7e136f77e50cbb130040f20b42dd1d5ac7540b5b",
   "author": "Soyef Ahmed <soyef@hotmail.co.uk>",
-  "date": "2026-12-09T21:08:59Z",
-  "subject": "Scale helm-nginx to three replicas.",
-  "body": "Give the promoter another dry commit to promote.\n"
+  "date": "2026-12-18T11:05:02Z",
+  "subject": "Scale helm-guestbook to three replicas.",
+  "body": "End-to-end test of the dev -> release -> prod release train: this commit\nshould soak in dev for 30 minutes, be fast-forwarded onto release by the\nrelease-train bot, and then appear in a prod promotion PR.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
 }
