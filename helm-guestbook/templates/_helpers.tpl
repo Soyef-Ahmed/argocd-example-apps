@@ -30,3 +30,11 @@ Create chart name and version as used by the chart label.
 {{- define "helm-guestbook.chart" -}}
 {{- printf "%s-%s" .Chart.Name .Chart.Version | replace "+" "_" | trunc 63 | trimSuffix "-" -}}
 {{- end -}}
+
+{{/*
+Redis Service the guestbook reads and writes through. Defaults to the helm-redis
+release deployed alongside this one in the same environment.
+*/}}
+{{- define "helm-guestbook.redisHost" -}}
+{{- default (.Release.Name | replace "helm-guestbook" "helm-redis") .Values.redis.host -}}
+{{- end -}}

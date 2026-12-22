@@ -11,6 +11,9 @@ image:
 
 containerPort: 80
 
+redis:
+  host: ""
+
 service:
   type: ClusterIP
   port: 80

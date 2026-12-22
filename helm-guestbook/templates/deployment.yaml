@@ -24,6 +24,13 @@ spec:
         - name: {{ .Chart.Name }}
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
           imagePullPolicy: {{ .Values.image.pullPolicy }}
+          env:
+            - name: GET_HOSTS_FROM
+              value: env
+            - name: REDIS_LEADER_SERVICE_HOST
+              value: {{ include "helm-guestbook.redisHost" . | quote }}
+            - name: REDIS_FOLLOWER_SERVICE_HOST
+              value: {{ include "helm-guestbook.redisHost" . | quote }}
           ports:
             - name: http
               containerPort: {{ .Values.containerPort }}
