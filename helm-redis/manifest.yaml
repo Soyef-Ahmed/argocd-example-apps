@@ -14,7 +14,7 @@ kind: Deployment
 metadata:
   name: development-helm-redis
 spec:
-  replicas: 3
+  replicas: 1
   selector:
     matchLabels:
       app: development-helm-redis

@@ -41,7 +41,14 @@ spec:
         release: development-helm-guestbook
     spec:
       containers:
-        - image: gcr.io/google-samples/gb-frontend:v5
+        - env:
+            - name: GET_HOSTS_FROM
+              value: env
+            - name: REDIS_LEADER_SERVICE_HOST
+              value: development-helm-redis
+            - name: REDIS_FOLLOWER_SERVICE_HOST
+              value: development-helm-redis
+          image: gcr.io/google-samples/gb-frontend:v5
           imagePullPolicy: IfNotPresent
           livenessProbe:
             httpGet:
