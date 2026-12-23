@@ -28,7 +28,7 @@ metadata:
     release: prod-helm-guestbook
   name: prod-helm-guestbook
 spec:
-  replicas: 2
+  replicas: 3
   revisionHistoryLimit: 3
   selector:
     matchLabels:
@@ -41,7 +41,14 @@ spec:
         release: prod-helm-guestbook
     spec:
       containers:
-        - image: gcr.io/google-samples/gb-frontend:v5
+        - env:
+            - name: GET_HOSTS_FROM
+              value: env
+            - name: REDIS_LEADER_SERVICE_HOST
+              value: prod-helm-redis
+            - name: REDIS_FOLLOWER_SERVICE_HOST
+              value: prod-helm-redis
+          image: gcr.io/google-samples/gb-frontend:v5
           imagePullPolicy: IfNotPresent
           livenessProbe:
             httpGet:

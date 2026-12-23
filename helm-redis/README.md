@@ -5,6 +5,6 @@ To hydrate the manifests in this repository, run the following commands:
 ```shell
 git clone https://github.com/Soyef-Ahmed/argocd-example-apps
 # cd into the cloned directory
-git checkout b13dbbe95c48e2bc605e451321645c99cf067867
-helm template . --name-template development-helm-redis --namespace development --include-crds
+git checkout b195bcdd5cafed0965dcaa21b5839727b08ce156
+helm template prod-helm-redis . --namespace prod --include-crds
 ```
