@@ -45,9 +45,9 @@ spec:
             - name: GET_HOSTS_FROM
               value: env
             - name: REDIS_LEADER_SERVICE_HOST
-              value: development-helm-redis
+              value: guestbook-store
             - name: REDIS_FOLLOWER_SERVICE_HOST
-              value: development-helm-redis
+              value: guestbook-store
           image: gcr.io/google-samples/gb-frontend:v5
           imagePullPolicy: IfNotPresent
           livenessProbe:
