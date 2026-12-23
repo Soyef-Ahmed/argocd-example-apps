@@ -9,6 +9,17 @@ spec:
   selector:
     app: prod-helm-redis
 ---
+apiVersion: v1
+kind: Service
+metadata:
+  name: guestbook-store
+spec:
+  ports:
+    - port: 6379
+      targetPort: 6379
+  selector:
+    app: prod-helm-redis
+---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
