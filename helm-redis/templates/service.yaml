@@ -8,3 +8,16 @@ spec:
   ports:
     - port: 6379
       targetPort: 6379
+{{- if .Values.storeServiceName }}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ .Values.storeServiceName }}
+spec:
+  selector:
+    app: {{ .Release.Name }}
+  ports:
+    - port: 6379
+      targetPort: 6379
+{{- end }}
