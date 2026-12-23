@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/Soyef-Ahmed/argocd-example-apps",
-  "drySha": "b195bcdd5cafed0965dcaa21b5839727b08ce156",
+  "drySha": "905622436280e85daa7c8a4eed8640eda03b852a",
   "author": "Soyef Ahmed <soyef@hotmail.co.uk>",
-  "date": "2026-12-22T17:46:01Z",
-  "subject": "Connect helm-guestbook to helm-redis and run one Redis replica.",
-  "body": "The guestbook frontend reads REDIS_LEADER_SERVICE_HOST and\nREDIS_FOLLOWER_SERVICE_HOST when GET_HOSTS_FROM=env. Point both at the\nhelm-redis release in the same environment, overridable with redis.host.\n\nhelm-redis pods are independent databases with no replication, so three\nreplicas made reads and writes land on different data. Run one.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+  "date": "2026-12-23T09:25:16Z",
+  "subject": "Point helm-guestbook at the guestbook-store Redis Service.",
+  "body": "Requires the helm-redis change that adds the guestbook-store Service;\nreleasing this without it leaves guestbook unable to reach Redis.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
 }
