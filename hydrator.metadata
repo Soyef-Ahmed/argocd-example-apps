@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/Soyef-Ahmed/argocd-example-apps",
-  "drySha": "48866ec00807f4671574c045ed74426840a913a2",
+  "drySha": "75e7da49f3ca627e11ce68f882291e9798258962",
   "author": "Soyef-Ahmed <40726208+Soyef-Ahmed@users.noreply.github.com>",
-  "date": "2026-12-23T09:32:53Z",
-  "subject": "Merge pull request #36 from Soyef-Ahmed/promote/guestbook-store",
-  "body": "Release: helm-guestbook uses guestbook-store\n"
+  "date": "2026-12-23T09:41:03Z",
+  "subject": "Merge pull request #39 from Soyef-Ahmed/promote/redis-guestbook-store",
+  "body": "Release: helm-redis adds the guestbook-store Service\n"
 }
