@@ -12,7 +12,7 @@ image:
 containerPort: 80
 
 redis:
-  host: ""
+  host: guestbook-store
 
 service:
   type: ClusterIP
